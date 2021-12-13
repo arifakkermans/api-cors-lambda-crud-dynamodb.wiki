@@ -49,11 +49,8 @@ The request body needs to be in JSON format and include the following properties
  - `numberOfPages` - String - Required
  - `releaseDate` - String (ISO 8601 standard)- Required
 
-
-Example request
+Example request body:
 ```
-POST /books/
-
 {
     "name": "1984",
     "isbn": "9780140862539",
@@ -64,16 +61,17 @@ POST /books/
     "releaseDate": "1949-02-10"
  }
 ```
+
+Response body:
+```
+Location: /books/9780140862539
+```
 ### Update an book ###
 
-PATCH `/books/{isbn}`
+PUT `/books/{isbn}`
 
-
-Example request
+Example request body:
 ```
-PUT /books/9780140862539
-
-Request body:
 {
     "name": "1984",
     "isbn": "9780140862539",
@@ -83,6 +81,10 @@ Request body:
     "numberOfPages": "328",
     "releaseDate": "1949-02-10"
  }
+```
+Response body:
+```
+Location: /books/9780140862539
 ```
 ### Delete an book ###
 
