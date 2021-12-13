@@ -1,4 +1,4 @@
-# Book API Service#
+# Book API Service #
 
 This API allows you to create a book.
 
@@ -10,7 +10,29 @@ GET `/books`
 
 Returns a list of books.
 
-
+Example response:
+```
+[
+  {
+    "release_date": "1995-02-10",
+    "languages": "English",
+    "book_name": "The Hitchhiker's Guide to the Galaxy",
+    "isbn": "9780575074842",
+    "number_of_pages": "224",
+    "countries": "US",
+    "authors": "Douglas Adams"
+  },
+  {
+    "release_date": "1949-02-10",
+    "languages": "English",
+    "book_name": "1984",
+    "isbn": "9780140862539",
+    "number_of_pages": "328",
+    "countries": "US",
+    "authors": "George Orwell"
+  }
+]
+```
 ### Get a single book ###
 
 GET `/books/{isbn}`
